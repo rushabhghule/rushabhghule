@@ -20,6 +20,6 @@ Same habit across all of it: understand the system, find where it stalls, fix it
 
 ## Links
 
-- Portfolio: [rushabhghule.github.io](https://rushabhghule.github.io/?utm_source=github&utm_medium=profile&utm_campaign=portfolio)
+- Portfolio: [rushabhghule.github.io](https://rushabhghule.github.io/?utm_source=github&utm_medium=readme&utm_campaign=portfolio)
 - LinkedIn: [linkedin.com/in/rushabhghule](https://www.linkedin.com/in/rushabhghule)
 - Pinterest: [pinterest.com/rogersg17](https://www.pinterest.com/rogersg17/)
